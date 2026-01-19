@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        table,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+    <title>Gayatri Veg Restaurant</title>
+    <link rel="stylesheet" type="text/css" href="Task-3.css">
+</head>
+<body>
+    <header class="hero-section">
+        <div class = "box">
+            <div class="navbar">
+                <h3>Gayatri Veg Restaurant</h3>
+                <a class="active-1" href="#Home">Home</a>
+                <a class="active-2" href="#Menu">Menu</a>
+                <a class="active-3" href="#About">About</a>
+                <a class="active-4" href="#Contact">Contact</a>
+
+            </div>
+        </div>
+    <figure id="Home">
+        <img src="Interior.jpg" alt="Interior" width="500" height="250"><br>
+    </figure>
+    </header>
+
+
+    <main>
+        <section class="menu-categories" id="Menu">
+            <h2>Our Menu</h2>
+
+            <!-- Starters Category -->
+            <article class="menu-category">
+                <h3>Starters</h3>
+                <div class="menu-item">
+                    <h3>Chilly Mushroom</h3>
+                    <p>chewy, tender</p>
+                    <span>Rs.50</span>
+                </div>
+                <div class="menu-item">
+                    <h3>Paneer Fry</h3>
+                    <p>Fresh Paneer, must try item</p>
+                    <span>Rs.50</span>
+                </div>
+            </article>
+
+            <!-- Mains Category -->
+            <article class="menu-category">
+                <h3>Mains</h3>
+                <div class="menu-item">
+                    <h3>Sambar Rice</h3>
+                    <p>Special Dish of the day</p>
+                    <span>Rs.90</span>
+                </div>
+            </article>
+
+            <!-- Desserts Category -->
+            <article class="menu-category">
+                <h3>Desserts</h3>
+                <div class="menu-item">
+                    <h3>Gulab Jamun</h3>
+                    <p>Soft, sweet, Juicy</p>
+                    <span>Rs.40</span>
+                </div>
+            </article>
+
+            <!-- Drinks Category -->
+            <article class="menu-category">
+                <h3>Drinks</h3>
+                <div class="menu-item">
+                    <h3>Limca</h3>
+                    <p>Very Refreshing</p>
+                    <span>Rs.20</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="weekly-specials">
+            <h2>Weekly Lunch Specials</h2>
+            <table style="width: 50%;">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Special</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Sambar Rice</td>
+                        <td>Rs.80</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Tomato Rice</td>
+                        <td>Rs.80</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    
+        <section class="contact-form" id="Contact">
+            <h2>Contact Us</h2>
+            <form method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" Placeholder="Enter Name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" Placeholder="Enter Email">
+
+                <label for="visit-date">Preferred Visit Date:</label>
+                <input type="date" id="visit-date" name="visit_date" Placeholder="Preferred Date">
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+
+        <address id="About">
+            <p>Gayatri Restaurant</p>
+            <p>Anand Street,</p>
+            <p>Kakinada, Andhra Pradesh, India.</p> 
+        </address>
+        <div class="social-media-icons">
+            <!-- Dummy links for social media icons -->
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+        <p>&copy; 2025 Gayatri Restaurant. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
